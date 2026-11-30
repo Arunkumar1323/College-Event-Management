@@ -1,3 +1,4 @@
+Development Team: College Event Management Development Team
 \# College Event Management System
 
 
