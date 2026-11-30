@@ -1,0 +1,7 @@
+Student Registration Details
+
+1. Arun - 101 - Technical Fest
+2. Akul - 102 - Cultural Fest
+3. Hanuma - 103 - Sports Day
+4. Lokesh - 104 - Technical Fest
+5. Kiran - 105 - Cultural Fest
